@@ -17,7 +17,7 @@ public class Main {
         System.out.println("informe o valor do lado");
         int lado = sc.nextInt();
         Desenhar desenho3d = new Desenhar3d();
-        Desenhar desenhar3d2 = new Desenhar2d();
+        Desenhar desenhar2d= new Desenhar2d();
 
 
         Quadrado quadrado = new Quadrado(lado, desenho3d);
